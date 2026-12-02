@@ -16,10 +16,7 @@ void solve() {
         int index = s[i] - 'a';
         s1Count[index]++;
     }
-
-
-    
-    
+  
 }
 
 int main() {
