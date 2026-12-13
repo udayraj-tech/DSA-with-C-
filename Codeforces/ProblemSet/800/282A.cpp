@@ -5,19 +5,27 @@ using namespace std;
 #define all(x) (x).begin(), (x).end()
 #define endl '\n'
 
-void solve() {
-    
-    
-}
 
 int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int t = 1;
+    int t;
     cin >> t;
+
+    int x = 0;
     while (t--) {
-        solve();
+        string s;
+        cin >> s;
+
+        
+        if(s[1] == '+'){
+            x++;
+        }else if(s[1] == '-'){
+            x--;
+        }
+        
     }
+    cout << x << "\n";
     return 0;
 }
