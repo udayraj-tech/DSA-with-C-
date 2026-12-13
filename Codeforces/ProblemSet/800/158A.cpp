@@ -16,18 +16,14 @@ void solve(){
 
     int cnt = 0;
 
-    for(int j = 0; j < k; j++){
-        if(s[j] >= k && s[j] != 0){
+    for(int j = 0; j < n; j++){
+        if(s[j] >= s[k - 1] && s[j] != 0){
             cnt += 1;
 
         }
     }
 
-    for(int i = k; i < n; i++){
-        if(s[i] == s[k] && s[i] != 0){
-            cnt += 1;
-        }
-    }
+    
     cout << cnt << "\n";
 }
 
