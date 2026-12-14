@@ -1,6 +1,6 @@
 #include<iostream>
 using namespace std;
-
+// to caital to lowercase 
 char toLower(char ch){
     if(ch >= 'a' && ch <= 'z'){
         return ch;
@@ -11,6 +11,7 @@ char toLower(char ch){
     }
 }
 
+// to lowercase to capital 
 int main(){
     char ch;
     cout <<"Enter the character: ";
