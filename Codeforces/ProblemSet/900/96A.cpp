@@ -6,6 +6,22 @@ using namespace std;
 #define endl '\n'
 
 void solve() {
+    string s;
+    cin >> s;
+
+    int left = 0;
+    for (int right = 0; right < (int)s.size(); right++) {
+        if (s[right] != s[left]) {
+            left = right;
+        }
+        if (right - left + 1 >= 7) {
+            cout << "YES\n";
+            return ;
+        }
+    }
+
+    cout << "NO\n";
+    return ;
     
     
 }
